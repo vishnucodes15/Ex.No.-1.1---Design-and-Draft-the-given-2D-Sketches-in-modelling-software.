@@ -3,6 +3,8 @@
 ## AIM
 
 To sketch the given drawing with dimensions using fusion 360 tool.
+
+
 <img width="532" height="582" alt="image" src="https://github.com/user-attachments/assets/dd889a42-f0af-4128-8b18-8c42592a5d47" />
 
 
